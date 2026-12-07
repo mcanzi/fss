@@ -17,14 +17,14 @@ knitr::opts_chunk$set(
 
 plot_font <- ""
 if (requireNamespace("ragg", quietly = TRUE) && requireNamespace("systemfonts", quietly = TRUE)) {
-  plot_font <- "Atkinson Hyperlegible Slides"
+  plot_font <- "Atkinson Hyperlegible Next Slides"
   if (!plot_font %in% systemfonts::registry_fonts()$family) {
     systemfonts::register_font(
       plot_font,
-      plain = "fonts/AtkinsonHyperlegible-Regular.ttf",
-      bold = "fonts/AtkinsonHyperlegible-Bold.ttf",
-      italic = "fonts/AtkinsonHyperlegible-Italic.ttf",
-      bolditalic = "fonts/AtkinsonHyperlegible-BoldItalic.ttf"
+      plain = "fonts/AtkinsonHyperlegibleNext-Regular.ttf",
+      bold = "fonts/AtkinsonHyperlegibleNext-Bold.ttf",
+      italic = "fonts/AtkinsonHyperlegibleNext-Italic.ttf",
+      bolditalic = "fonts/AtkinsonHyperlegibleNext-BoldItalic.ttf"
     )
   }
   knitr::opts_chunk$set(dev = "ragg_png")
@@ -54,7 +54,7 @@ options(
 
 lecture_file <- sub("\\..*$", ".html", basename(knitr::current_input()))
 lecture_count <- 12
-lecture_label <- sprintf('"lecture %s / %s"', substr(lecture_file, 1, 2), lecture_count)
+lecture_label <- sprintf('"Lecture %d of %d"', as.integer(substr(lecture_file, 1, 2)), lecture_count)
 slides_url <- paste0("https://mcanzi.de/fss/", lecture_file)
 
 qr_uri <- ""
