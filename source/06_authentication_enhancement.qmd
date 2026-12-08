@@ -59,7 +59,7 @@ _Source: Corcoran & Conner (2014), Science_
 
 ## Covert recordings
 
-Much casework involves covert recordings of people who have been bugged. The microphone may be hidden under clothing or behind an obstacle, people may talk quietly, and engines or music may cover the speech.
+Much casework involves covert recordings of people who have been bugged. The microphone may be hidden under clothing or behind an obstacle, people may talk softly, and engines or music may cover the speech.
 
 . . .
 
@@ -69,7 +69,7 @@ The recording may also have been edited before investigators received it.
 
 - [Audio forensics]{.hl} covers checking that a recording is authentic, enhancing it, working out what was said and who said it, and helping to reconstruct events
 - Authentication and enhancement are technical, and usually done by audio engineers. Working out what was said needs linguistic and phonetic training
-- Every step is documented in a [chain of evidence]{.hl}: who received, copied, accessed or changed the material, and when. This protects the evidence from interference while it is with the police, lawyers or experts
+- Every step is documented in a [chain of evidence]{.hl}: who received, copied, accessed or changed the material, and when. The chain protects the evidence from interference while it is with the police, lawyers or experts
 
 # Authentication
 
@@ -99,7 +99,7 @@ Several experts may listen together and reach a joint view.
 
 ## Tape and digital files
 
-- On analogue tape, the signal is a pattern on the magnetic surface, which special equipment can make visible. In the Yorkshire Ripper hoax case (session 3), this showed that the speech had been recorded over existing music
+- On analogue tape, the signal is a pattern on the magnetic surface, which special equipment can make visible. In the Yorkshire Ripper hoax case (session 3), the visible pattern revealed that the speech had been recorded over existing music
 - Digital files have no physical form, but the electric network frequency (ENF, session 3) can show whether a recording has been edited
 - For both, experts check level changes, such as voices suddenly getting louder, and the [noise floor]{.hl}: the background sound of a recording, which normally stays fairly constant
 
@@ -172,7 +172,7 @@ _Source: Corcoran, Barber & Conner (2009), Science_
 
 Adapted from Zjalic (2020), as in Leemann et al. (2024).
 
-## The golden rule
+## The aim of enhancement
 
 - [Enhancement]{.hl} aims to improve [intelligibility]{.hl}, the proportion of words a listener can identify, even when the overall [quality]{.hl} of the signal suffers
 - A disturbing noise stays in if removing it would make speech harder to understand. Every step is documented so that it can be repeated, and enhanced files are usually not used for acoustic measurements, because processing can change the properties of speech sounds
@@ -210,7 +210,7 @@ All three replace part of the signal with something that was not recorded. They 
 - [Amplification]{.hl} can be applied by hand to quiet passages, or automatically with dynamic range compression, which raises quiet sounds and lowers loud ones. Background noise is amplified too
 - Reverberation smears the energy of each sound over the following sounds, as in a dining hall or an indoor pool. [De-reverberation]{.hl} needs the room's acoustic response and the positions of speaker and microphone, and is very hard to do well
 
-## Order matters
+## Order of the steps
 
 - Enhancement is a sequence, for example a filter, then de-hum, then de-reverberation, and each step works on the output of the previous one. A different order can give a different result, so experts try several filters and orders on copies, and keep the one that gives the most intelligible speech
 - Quality and intelligibility can pull apart: a recording full of crackle and hiss may stay intelligible because fricatives are still audible, and filtering out the hiss would remove the fricatives too
@@ -268,7 +268,7 @@ _Source: Prat, Taub & Yovel (2016), Scientific Reports_
 ## Safeguards
 
 - The analyst first works without knowing the purpose of the case. Ideally an assistant prepares the material and talks to the client, and passes on no context
-- Information can be revealed later to see whether it changes what the analyst hears. This matters most for names and places, which are especially prone to priming
+- Information can be revealed later to see whether it changes what the analyst hears. Such checks are most useful for names and places, which are especially prone to priming
 - One analyst can transcribe the material several times, or several analysts can work independently and compare. Sometimes a court decides that the content is too uncertain to be admitted
 
 ## Discussion
@@ -280,19 +280,19 @@ Whose transcript would you rather give a jury, and what could each of them get w
 ## Techniques
 
 - The linguistic context helps. In _I was talking last night to a σ_, the unclear syllable σ is almost certainly a common noun. Vowels, intonation and rhythm survive noise better than consonants, so the number of syllables is often clear
-- Clearer instances of the same word elsewhere in the recording help with the unclear ones. Because of this [cross-referencing]{.hl}, transcripts are built up out of order, going back and forth
+- Instances of the same word that are easier to hear elsewhere in the recording help with the unclear ones. Because of this [cross-referencing]{.hl}, transcripts are built up out of order, going back and forth
 - Consultants help with particular languages and dialects, specialist vocabulary, or speech disorders
 
 ## What goes into the transcript?
 
 - Real speech has false starts, repetitions, pauses, overlaps and slang. How much should a transcript for jurors show?
-- Uncertain passages are usually marked, for example in brackets, and alternatives are given side by side. Overlap is shown only where it matters
+- Uncertain passages are usually marked, for example in brackets, and alternatives are given side by side. Overlap is shown only where it is relevant
 - Words and grammar are kept as spoken (_he weren't_), but spelling is standard: a dropped /h/ or [f] for /θ/ is not usually shown
 - Recordings in several languages raise questions of translation as well
 
 ## A transcript in three languages {.smaller}
 
-Foulkes, French & Wilson (2019) describe a case from Ghana: an hour-long recording of five men, apparently discussing a cocaine importation. All five agreed they were there, so the question was who said what.
+Foulkes, French and Wilson (2019) describe a case from Ghana: an hour-long recording of five men, apparently discussing a cocaine importation. All five agreed they were there, so the question was who said what.
 
 - The transcript supplied by the client had been made by a receptionist, in standard English, and covered only part of the recording
 - The speech mixed English, Twi and some Hausa, with frequent code-switching, outdoor noise, and heated overlapping argument
@@ -319,7 +319,7 @@ _Source: Hage, Jiang, Berquist, Feng & Metzner (2013), PNAS_
 
 ## One word in dispute
 
-- Sometimes one phrase, word or even one sound matters in a case. There may be no agreed version, or two competing ones
+- Sometimes a case turns on one phrase, word or even one sound. There may be no agreed version, or two competing ones
 - The phonetician analyses the questioned stretch acoustically, ideally comparing it with clear examples of the candidate words from the same recording, and with what is known about the speaker's accent
 
 ## "I" or "they"? {.smaller}
@@ -331,8 +331,8 @@ _Source: Hage, Jiang, Berquist, Feng & Metzner (2013), PNAS_
 
 ## Priming
 
-- Context changes what we hear. A transcript, or a suggestion from one side, can make listeners lock in to one interpretation: this is [priming]{.hl}
-- Misheard song lyrics are a harmless example: once someone has told you the nonsense version, it is hard to hear anything else. It matters most when jurors are given a transcript of a poor recording
+- Context changes what we hear. A transcript, or a suggestion from one side, can make listeners lock in to one interpretation, an effect called [priming]{.hl}
+- Misheard song lyrics are a harmless example: once someone has told you the nonsense version, it is hard to hear anything else. Priming does most harm when jurors are given a transcript of a poor recording
 
 ## Before we go on: activity 6A
 
@@ -350,11 +350,11 @@ In the next case, the recording itself is the point. If you want to try it, list
 ## Keeping it from the jury
 
 - Both legal teams agreed that the phrase should not appear in any transcript given to the jury, because of the risk of priming
-- The defence also asked for that section to be cut from the recording played in court. This was refused at first, then granted on appeal. The retrial jury found Bain not guilty. It is not clear what part the recording played
+- The defence also asked for that section to be cut from the recording played in court. The request was refused at first, then granted on appeal. The retrial jury found Bain not guilty. It is not clear what part the recording played
 
 ## The priming experiment
 
-Fraser, Stevenson & Marks (2011) played the call to listeners.
+Fraser, Stevenson and Marks (2011) played the call to listeners.
 
 - Without any suggestion, almost no one heard "I shot the prick"
 - When it was suggested, 30% heard it

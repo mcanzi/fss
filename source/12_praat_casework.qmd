@@ -226,7 +226,7 @@ Simulated data. Plot your own speakers' normal and disguised readings in the sam
 - A comparison weighs [similarity]{.hl} against [typicality]{.hl} in a relevant population, here the speakers you measured
 - Listening comes first, and familiarity with a voice can bias the rest of the analysis
 - Some measures vary more than others within a speaker, even between two readings on the same day
-- A profile is only as strong as the features behind each claim
+- Each claim in a profile needs features that support it
 - Disguise changes some features and leaves others, which can still link the speaker to their normal voice
 :::
 

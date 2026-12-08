@@ -34,13 +34,13 @@ _Source: Henneberg, Lambert & Leigh (1997), Natural Science_
 
 . . .
 
-Labov showed, by listening and by acoustic analysis, that the caller and the suspect had different accents.
+Labov found, by listening and by acoustic analysis, that the caller and the suspect had different accents.
 
 ## Two vowels
 
 - The caller had a [Boston]{.hl} accent: he used almost the same vowel in _bomb_ and _off_
 - Prinzivalli had a [New York]{.hl} accent, which keeps the two vowels apart
-- Prinzivalli was acquitted; the judge named the phonetic evidence as crucial for reasonable doubt
+- Prinzivalli was acquitted; the judge named the phonetic evidence as essential to reasonable doubt
 
 . . .
 
@@ -445,7 +445,7 @@ Try a live spectrogram of your own voice: search for "Chrome Music Lab spectrogr
 - [F2]{.hl} goes up as the vowel gets fronter: front [i] high F2, back [u] low F2
 - F3 reflects lip rounding; F4 and above often carry speaker-specific information
 
-## Bigger tract, lower formants
+## Vocal tract size and formants
 
 ```{r}
 #| label: formants
@@ -584,7 +584,7 @@ Surveys of forensic phoneticians worldwide (Gold & French, 2011, 2019):
 
 ## Why F1 comes second
 
-Landline telephones pass only about 350 to 3,400 Hz. This tends to raise F1 estimates, especially in close vowels with low F1. We come back to recording quality in session 4.
+Landline telephones pass only about 350 to 3,400 Hz. The narrow band tends to raise F1 estimates, especially in close vowels with low F1. We come back to recording quality in session 4.
 
 ## Which features identify a speaker best?
 

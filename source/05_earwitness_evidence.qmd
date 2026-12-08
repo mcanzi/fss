@@ -26,7 +26,7 @@ source("slides_setup.R", local = knitr::knit_global())
 _Source: McComb, Shannon, Sayialel & Moss (2014), PNAS_
 :::
 
-## A ransom in the Bronx
+## The ransom handover
 
 - In March 1932, the 20-month-old son of the aviator Charles Lindbergh was taken from his nursery in New Jersey. A note asked for a ransom of $50,000
 - A month later, Lindbergh drove his negotiator to a cemetery in the Bronx for the handover and stayed in the car, 70 to 100 metres away. In the dark, someone shouted to the negotiator: "Hey, Doctor! Over here, over here!" Lindbergh never saw the man, and a month later the child was found dead
@@ -121,8 +121,8 @@ _Source: McComb, Shannon, Sayialel & Moss (2014), PNAS_
 
 Foils are matched on two things.
 
-- The witness's description, with caution: in practice, sex, broad accent type, age and ethnicity
-- The suspect's own voice, which matters more. With [suspect resemblance]{.hl}, the foils share the suspect's accent, f0 and speech tempo
+- The witness's description, with caution: usually sex, broad accent type, age and ethnicity
+- The suspect's own voice, which counts for more. With [suspect resemblance]{.hl}, the foils share the suspect's accent, f0 and speech tempo
 
 . . .
 
@@ -138,7 +138,7 @@ The suspect grew up in Glasgow and now lives in a small town in Cornwall, where 
 ## Building a parade
 
 - Usually five to eight foils; England and Wales use eight, so nine voices in all
-- About 60 seconds of speech per voice, although recent studies suggest that 15–30 seconds may be enough
+- About 60 seconds of speech per voice, although recent research suggests that 15–30 seconds may be enough (Pautz et al., 2023)
 - All samples in the same speaking style as each other and as the voice the witness heard. Spontaneous speech gives better recognition than read speech
 - In England and Wales, samples are spliced together from police interviews, so that the listener attends to the voice and not the content, and contain no mention of any crime
 - All this has to happen quickly, because the witness's memory of the voice fades
@@ -175,7 +175,7 @@ Butcher (1996) assessed a 12-voice line-up in South Australia.
 
 ## Serial and sequential parades
 
-- In a [serial parade]{.hl} ("all at once"), recommended in the UK, the witness hears every voice, may replay any of them, and then decides. This puts a heavy load on working memory
+- In a [serial parade]{.hl} ("all at once"), recommended in the UK, the witness hears every voice, may replay any of them, and then decides. Hearing every voice before deciding puts a heavy load on working memory
 - In a [sequential parade]{.hl} ("one at a time"), 20–25 sentences by the suspect and the foils are played in random order, and the witness answers yes or no after each. A score of about 85% or more is usually taken to mean that the witness can identify the target (Hollien, 2012), but repeated sentences let witnesses learn the voices, and some then "lock in" on the wrong one
 
 ## Four outcomes
@@ -236,7 +236,7 @@ Leemann et al. (2024) group them by where they come from:
 ## The perpetrator's voice
 
 - Courts treat a witness who knew the speaker as more believable. Voice parades are not usually held in that case, because the question changes: can the witness recognise the person they claim to know?
-- [Typicality]{.hl} matters too. A voice with features that are rare in the witness's experience, such as a lisp or an unusual accent, is easier to pick out than one that shares most features with the population
+- [Typicality]{.hl} counts too. A voice with features that are rare in the witness's experience, such as a lisp or an unusual accent, is easier to pick out than one that shares most features with the population
 
 ## Accent and language
 
@@ -260,7 +260,7 @@ ggplot(tel, aes(pair, rating, fill = condition)) +
   labs(x = NULL, y = "Rated difference (1–9)", fill = NULL)
 ```
 
-Simulated, following the pattern in Nolan, McDougall & Hudson (2013). Voices sound most alike over the telephone, which cuts speaker-specific frequencies, and most different when one sample is studio quality and the other telephone.
+Simulated, following the pattern in Nolan, McDougall and Hudson (2013). Voices sound most alike over the telephone, which cuts speaker-specific frequencies, and most different when one sample is studio quality and the other telephone.
 
 ## What this means for parades
 
@@ -270,7 +270,7 @@ Simulated, following the pattern in Nolan, McDougall & Hudson (2013). Voices sou
 ## Disguise
 
 - Disguise can make identification rates drop sharply. [Whisper]{.hl} is one of the easiest disguises: the vocal folds do not vibrate, so there is no f0
-- In Orchard & Yarmey (1995), a whispered voice, or a change in tone between the crime and the line-up, made identification harder, whether or not the target voice was in the line-up
+- In Orchard and Yarmey (1995), a whispered voice, or a change in tone between the crime and the line-up, made identification harder, whether or not the target voice was in the line-up
 - Natural causes alter the voice too: a heavy cold, hoarseness, a mask over the mouth. With a strong disguise, a parade may not be worth holding
 
 ## How much speech?
@@ -280,7 +280,7 @@ Simulated, following the pattern in Nolan, McDougall & Hudson (2013). Voices sou
 
 ## How long did they hear it?
 
-- Witnesses often cite a long exposure as the reason for their confidence, but they are poor judges of it. In Orchard & Yarmey (1995), students heard a mock kidnapper for 30 seconds or 8 minutes, and almost all overestimated how long they had listened, the 30-second group most of all
+- Witnesses often cite a long exposure as the reason for their confidence, but they are poor judges of it. In Orchard and Yarmey (1995), students heard a mock kidnapper for 30 seconds or 8 minutes, and almost all overestimated how long they had listened, the 30-second group most of all
 - Courts should be cautious about claims of long exposure unless something else confirms them
 
 ## Delay
@@ -314,7 +314,7 @@ frames(lapply(c(2, 4, 6), delay_frame),
 
 McGehee (1937): listeners picked a voice they had heard once out of five. After five months, identification fell below chance. Most later studies also find a decline (Papcun, Kreiman & Davis, 1989), some a smaller one (Van Wallendael et al., 1994).
 
-## Why delay matters in court
+## Delay and the weight of an identification
 
 - Unlike exposure, the delay between the crime and the parade is almost always known exactly
 - An identification made soon after the crime carries more weight than one made months later, and expert reports treat the delay as one indicator of reliability. Results differ between studies partly because some voices are much easier to recognise than others
@@ -329,7 +329,7 @@ McGehee (1937): listeners picked a voice they had heard once out of five. After 
 
 - Because of [confirmation bias]{.hl}, a listener who expects a particular voice tends to hear it in the line-up, especially when they think they know the speaker
 - Confidence says little about accuracy for unfamiliar voices (Hammersley & Read, 1985; Smith et al., 2020). For familiar voices, confidence and accuracy do go together (Yarmey et al., 2001)
-- Describing the voice before the line-up can make identification less accurate, without lowering confidence. This is [verbal overshadowing]{.hl} (Perfect, Hunt & Harris, 2002)
+- Describing the voice before the line-up can make identification less accurate, without lowering confidence, an effect called [verbal overshadowing]{.hl} (Perfect, Hunt & Harris, 2002)
 
 ## Confidence and accuracy
 
@@ -377,7 +377,7 @@ Some listeners are simply better than others, so averages from experiments canno
 
 ## Experiments and real cases
 
-The most reliable earwitness knew the voice, heard a lot of it in good conditions and without disguise, talked with the perpetrator in an accent they know, heard several speaking styles, paid attention, and took part in a parade soon after. In practice, a witness rarely meets more than a few of these conditions.
+The most reliable earwitness knew the voice, heard a lot of it in good conditions and without disguise, talked with the perpetrator in an accent they know, heard several speaking styles, paid attention, and took part in a parade soon after. Real witnesses rarely meet more than a few of these conditions.
 
 . . .
 
@@ -530,12 +530,12 @@ For the practical sessions (book activities 5A–5D):
 ## Cases {.refs}
 
 - R v Assad Khan (Central Criminal Court, 2002), described in Nolan (2003)
-- R v Burrell (Australia, 2001 and 2009), discussed in McGorrery & McMahon (2017)
+- R v Burrell (Australia, 2001 and 2009), discussed in McGorrery and McMahon (2017)
 - R v Crow [2021] EWCA Crim 617
 - R v Flynn and St John [2008] EWCA Crim 970
-- R v Golledge (Australia), discussed in McGorrery & McMahon (2017)
+- R v Golledge (Australia), discussed in McGorrery and McMahon (2017)
 - R v Hersey [1998] Crim LR 281
-- State of New Jersey v. Hauptmann (1935), discussed in Solan & Tiersma (2003)
+- State of New Jersey v. Hauptmann (1935), discussed in Solan and Tiersma (2003)
 
 ## Sources of the animal facts {.refs}
 

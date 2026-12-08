@@ -119,7 +119,7 @@ The midpoint is the usual compromise: far enough from both consonants to be fair
 
 . . .
 
-This is within-speaker variation. In a speaker comparison, a difference between two recordings only counts if it is larger than the speaker's own variation (session 4).
+The spread between your readings is within-speaker variation. In a speaker comparison, a difference between two recordings only counts if it is larger than the speaker's own variation (session 4).
 
 # f0 and articulation rate
 
@@ -220,7 +220,7 @@ Simulated data. Each grey point is one speaker's vowel; with your own measuremen
 
 . . .
 
-These differences matter in session 12: a feature that varies a lot across speakers says less about who is speaking than one that is rare.
+These differences come back in session 12: a feature that varies a lot across speakers says less about who is speaking than one that is rare.
 
 ## Sentences A and B across speakers
 

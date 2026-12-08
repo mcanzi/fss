@@ -299,7 +299,7 @@ Simulated vowels: the same speaker never says a vowel twice the same way, and di
 | 7 LAAP | Where did an asylum seeker grow up? |
 | 13 Expert witnesses | How do experts report, and what do courts do with it? |
 
-# Beware the CSI effect
+# The CSI effect
 
 ::: {.fact}
 `Did you know:` lyrebirds are famous for imitating [chainsaws]{.hl} and other machines. But the well-known recordings come from captive birds, such as one at Adelaide Zoo: as of 2014, no recording was known of a wild lyrebird mimicking a mechanical sound.
@@ -318,13 +318,13 @@ _Source: Taylor (2014), The Conversation_
 
 - Analyses take days
 - Experts rarely, if ever, report "match" or "mismatch": there is almost always some doubt
-- Objectivity and transparency matter more than speed
+- Objectivity and transparency come before speed
 - No two samples of speech are ever identical, so there is no such thing as a voice "match"
 
-## Even DNA is not a "match"
+## What a DNA match means
 
 - A DNA sample from a crime scene is identical to the suspect's DNA
-- This does not mean the suspect committed the crime: it means they could have
+- The match does not mean that the suspect committed the crime: it means they could have
 - So could everyone else who shares that profile, possibly thousands of people
 - Other evidence, such as where the suspect was or a motive, is for the court to weigh
 
@@ -339,7 +339,7 @@ The expert weighs the evidence under two competing [propositions]{.hl}:
 
 The expert then asks how much more likely the evidence is under one proposition than under the other. More in sessions 4 and 8.
 
-## Similar is not enough
+## Typicality
 
 ```{r}
 #| label: typicality
@@ -374,7 +374,7 @@ frames(lapply(1:2, case_frame),
 
 Simulated mean F0 of adult male speakers. Solid: offender. Dashed: suspect.
 
-## Similar is not enough
+## Typicality
 
 In both cases, the offender and the suspect differ by only 2 Hz. But:
 

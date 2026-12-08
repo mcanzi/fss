@@ -110,7 +110,7 @@ Acoustic analysis itself is valid. Experts measure specific features across many
   - technical: background noise, telephone transmission, reverberation, very short samples
 - All of this can change within a single recording
 
-## So: no "match"
+## Strength of evidence
 
 - Two recordings will always show some differences and some similarities
 - The expert assesses how strongly the evidence supports one explanation over the other, and reports this on a scale
@@ -127,9 +127,9 @@ _Source: Janik & Sayigh (2013), Journal of Comparative Physiology A_
 
 - High [between-speaker]{.hl} variation: speakers differ from each other
 - Low [within-speaker]{.hl} variation: stable across the day, health, situations
-- Robust to transmission: survives the telephone
-- Robust to disguise and mimicry
-- And practical: frequent, easy to measure
+- Survives transmission, such as the telephone
+- Hard to disguise or mimic
+- Frequent and easy to measure
 
 ## Similarity and typicality
 
@@ -200,7 +200,7 @@ Simulated. Telephones cut energy below about 350 Hz, which raises measured F1, m
 _Source: Bruck (2013), Proceedings of the Royal Society B_
 :::
 
-## Many layers
+## Layers of speech
 
 Speech is [componential]{.hl}: it has layers that are largely independent of each other.
 
@@ -275,7 +275,7 @@ Shortcuts in fluent speech, used differently by accent and by speaker:
 ## Fundamental frequency
 
 - Mean, range and standard deviation; at least about one minute of speech for representative values
-- Robust to noise, and survives the telephone: f0 can be reconstructed from the harmonics. Harmonics at 500, 600, 700 and 800 Hz imply an f0 of 100 Hz
+- Little affected by noise, and survives the telephone: f0 can be reconstructed from the harmonics. Harmonics at 500, 600, 700 and 800 Hz imply an f0 of 100 Hz
 - But f0 varies a lot within a speaker: louder on the phone, higher in read speech, lower in the morning, higher when agitated
 - Most useful for eliminating suspects, and easy to explain to a court
 
@@ -298,7 +298,7 @@ Simulated. In the real Swiss German data (500 men, spontaneous speech), the medi
 
 - [Articulation rate]{.hl} varies less within a speaker than speaking rate
 - But research data often come from students. In UK police interviews, suspects sometimes read a statement prepared by their lawyers: often slower and less fluent than their spontaneous speech
-- [Rhythm]{.hl}: the percentage of vocalic intervals (%V) is speaker-specific and robust to speaking style (Leemann, Kolly & Dellwo, 2014)
+- [Rhythm]{.hl}: the percentage of vocalic intervals (%V) is speaker-specific and stable across speaking styles (Leemann, Kolly & Dellwo, 2014)
 
 ## Higher-level features
 
@@ -364,7 +364,7 @@ _Source: King et al. (2013), Proceedings of the Royal Society B_
 
 ## From "match" to strength of evidence
 
-- Before the 1990s, conclusions were often binary (the same speaker, or not). This is now widely rejected, because no speech feature is unique or invariant
+- Before the 1990s, conclusions were often binary (the same speaker, or not). Binary conclusions are now widely rejected, because no speech feature is unique or invariant
 - Most practitioners now express conclusions as [likelihood ratios]{.hl} (LRs), as recommended for forensic science generally (AFSP, 2009)
 
 ## Crossing the road
@@ -372,11 +372,11 @@ _Source: King et al. (2013), Proceedings of the Royal Society B_
 - [Evidence]{.hl}: the traffic you see, its speed, the width of the road
 - Two [hypotheses]{.hl}: I can cross safely; I cannot
 - You weigh how likely the evidence is under each, and cross if the first clearly outweighs the second
-- Other information also matters: how much of a hurry you are in, your experience of this road
+- Other information counts too: how much of a hurry you are in, your experience of this road
 
 . . .
 
-This is Bayesian reasoning, which forensic science applies formally.
+Weighing evidence under two hypotheses is Bayesian reasoning, which forensic science applies formally.
 
 ## The likelihood ratio
 

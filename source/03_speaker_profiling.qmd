@@ -224,7 +224,7 @@ frames(lapply(1:2, koester_frame),
 
 . . .
 
-In practice, analysts usually report a broad area ("northern England"), narrowed only when specific features allow it. In Australia or New Zealand, there is little regional variation to work with.
+Analysts usually report a broad area ("northern England"), narrowed only when specific features allow it. In Australia or New Zealand, there is little regional variation to work with.
 
 ## Social background
 
@@ -338,7 +338,7 @@ ggplot(grid, aes(t / 60, Hz)) +
 
 Simulated. Grey: the grid's reference log. Orange: the hum extracted from a one-minute recording, which matches only one stretch of the log.
 
-# Handle with care
+# Information that needs caution
 
 ::: {.fact}
 `Did you know:` in red deer, the voice really does reveal size. The lowest formants of a stag's roar go [down]{.hl} with body weight and age, while f0 does not track weight in adult stags. In humans, the link between voice and body size is weak.

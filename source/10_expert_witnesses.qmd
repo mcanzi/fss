@@ -62,7 +62,7 @@ _Source: Clarke, Reichard & Zuberbühler (2006), PLoS ONE_
 - Most cases are criminal, in national or state courts. Speaker comparison evidence was also heard at the UN war crimes tribunals, against Radislav Krstić and Slobodan Milošević
 - Experts also appear in civil cases, such as trademark disputes, and in employment tribunals
 
-## A first time for everything
+## Admitting a new kind of evidence
 
 - Many legal systems know little about the value and limits of forensic sciences. A judge may have to decide whether to admit a kind of evidence for the first time
 - In the 2007 Ghana drugs case (sessions 4 and 6), forensic speech and audio analysis was used in Ghana for the first time. The team wrote a short report on the field for the judge before the trial, and answered his questions about whether to admit it
@@ -108,7 +108,7 @@ In Daubert v. Merrell Dow Pharmaceuticals (1993), the US Supreme Court asked whe
 ## Voiceprints under Frye
 
 - The uneven rules show in [voiceprint]{.hl} evidence, the visual matching of spectrograms as if they were fingerprints (session 4). In the 1960s and 1970s a small group of practitioners used it; most phoneticians considered it invalid
-- Was it "generally accepted"? That depended on whether the field was voiceprint examiners or speech science. It was accepted in Alaska and Maine, and rejected in California, Maryland and Pennsylvania (Tiersma & Solan, 2002)
+- Was it "generally accepted"? The answer depended on whether the field was voiceprint examiners or speech science. It was accepted in Alaska and Maine, and rejected in California, Maryland and Pennsylvania (Tiersma & Solan, 2002)
 
 ## Language experts in US courts
 
@@ -336,7 +336,7 @@ The expert confirms their credentials, and the barrister usually summarises the 
 - In an inquisitorial court, the judge may then question the expert to clarify the facts
 - In an adversarial court, the other side's barrister may [cross-examine]{.hl} the expert. The prosecution carries the burden of proof; the defence only needs to leave reasonable doubt
 
-## Under attack
+## Cross-examination tactics
 
 - A common tactic is to expose inconsistencies or gaps in expertise. In Ghana, the defence repeatedly pointed to the UK experts' lack of knowledge of Ghanaian languages; they referred those questions to their Ghanaian colleague
 - In one UK case, barristers went through an expert's CV to show the court that the expert had no recent publications and had not attended conferences for years
@@ -344,7 +344,7 @@ The expert confirms their credentials, and the barrister usually summarises the 
 
 ## After the case
 
-- When experts disagree, they usually meet to narrow their differences and write a [joint statement]{.hl} of where they agree and why they still disagree. This helps the court a great deal
+- When experts disagree, they usually meet to narrow their differences and write a [joint statement]{.hl} of where they agree and why they still disagree. A joint statement helps the court a great deal
 - Experts often never learn whether their evidence made a difference. Their work should not be judged by convictions or "wins": cases are decided on many grounds, and the duty is to the court
 
 ## Discussion

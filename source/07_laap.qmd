@@ -175,11 +175,11 @@ Professional bodies have endorsed the guidelines, but they say nothing about how
 
 From the opening of a LINGUA interview, translated (Hubbuch, 2019):
 
-> **C**: I do, I do, but who are you?
-> **I**: Well, how shall I put this… I am an independent expert.
-> **C**: And where are you?
-> **I**: It doesn't matter.
-> **C**: Mhm. Yes it does.
+> C: I do, I do, but who are you?
+> I: Well, how shall I put this… I am an independent expert.
+> C: And where are you?
+> I: It doesn't matter.
+> C: Mhm. Yes it does.
 
 . . .
 
@@ -330,7 +330,7 @@ _Source: Gero, Bøttcher, Whitehead & Madsen (2016), Royal Society Open Science_
 
 ## A compromise
 
-In 2009, the International Association for Forensic Phonetics and Acoustics (IAFPA) accepted a role for trained native speakers working under the supervision of linguists. In practice:
+In 2009, the International Association for Forensic Phonetics and Acoustics (IAFPA) accepted a role for trained native speakers working under the supervision of linguists. Four arrangements are in use:
 
 1. the linguist analyses, in close consultation with a native speaker
 2. a trained native speaker analyses, under close supervision
