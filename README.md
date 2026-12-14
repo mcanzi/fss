@@ -27,6 +27,6 @@ The sessions are [Quarto](https://quarto.org) revealjs decks (`source/*.qmd`). R
 
 Requires [Quarto](https://quarto.org) (bundled with RStudio), `simling` (`remotes::install_github("mcanzi/simling")`) and `tidyverse`; optional: `qrcode` (QR codes), `ragg` and `systemfonts` (Atkinson Hyperlegible Next in the figures).
 
-## License
+## Licence
 
 Course materials © Massimiliano Canzi, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (see `LICENSE.md`). Code is licensed under the MIT License (see `LICENSE-CODE.md`). The fonts used in the slide theme (Charis, Atkinson Hyperlegible Next, Atkinson Hyperlegible Mono) are licensed under the SIL Open Font License 1.1 (see `source/fonts/OFL-*.txt`).
