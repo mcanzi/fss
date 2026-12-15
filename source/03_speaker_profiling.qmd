@@ -146,6 +146,7 @@ ggplot(sw, aes(f0, colour = sex, linetype = style)) +
   scale_colour_manual(values = c(Men = kingfisher, Women = hornbill)) +
   scale_x_continuous(breaks = seq(75, 300, 25)) +
   labs(x = "Mean f0 of a speaker (Hz)", y = NULL, colour = NULL, linetype = NULL) +
+  guides(colour = guide_legend(order = 1), linetype = guide_legend(order = 2)) +
   theme(axis.text.y = element_blank())
 ```
 

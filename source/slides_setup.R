@@ -53,7 +53,7 @@ options(
 )
 
 lecture_file <- sub("\\..*$", ".html", basename(knitr::current_input()))
-lecture_count <- 12
+lecture_count <- length(list.files(pattern = "^[0-9]{2}_.*\\.qmd$"))
 lecture_label <- sprintf('"Lecture %d of %d"', as.integer(substr(lecture_file, 1, 2)), lecture_count)
 slides_url <- paste0("https://mcanzi.de/fss/", lecture_file)
 
