@@ -1,4 +1,4 @@
-# Introduction to Forensic Speech Science <img src="logo.png" align="right" height="139" alt="Forensic Speech Science logo, a schwa, the vowel of a filled pause, in front of a violet moon" />
+# Introduction to Forensic Speech Science
 
 Slides for Introduction to Forensic Speech Science by Dr Massimiliano Canzi. The sessions follow the chapters of Leemann, A., Perkins, R., Sullivan Buker, G., & Foulkes, P. (2024), *An Introduction to Forensic Phonetics and Forensic Linguistics*, Routledge: chapters 1 to 7 (forensic phonetics and LAAP), chapters 10 to 12 (language in the legal process and authorship analysis) and chapter 13 (expert witnesses). Sessions 8 and 9 are built from the original studies those chapters cover. The figures use simulated data, except for published results that are labelled as such (for example McGehee, 1937, in session 5).
 
